@@ -40,6 +40,44 @@ The analysis examines ride distribution, seasonal usage, ride duration, weekday-
 - Consider when and where casual riders are most active when planning promotions.
 - Continue monitoring rider patterns to assess whether future marketing initiatives align with membership-conversion goals.
 
+## Visualizations
+
+### 1. Ride Distribution
+
+![Ride Distribution](Visualizations/01_Ride_Distribution.png)
+
+### 2. Monthly Rides by Rider Type
+
+![Monthly Rides](Visualizations/02_Monthly_Rides_by_Rider_Type.png)
+
+### 3. Ride Duration
+
+![Ride Duration](Visualizations/03_Ride_Duration.png)
+
+### 4. Weekday vs Weekend Usage
+
+![Weekday vs Weekend](Visualizations/04_Weekday_vs_Weekend_Usage.png)
+
+### 5. Top 10 Starting Stations — Casual Riders
+
+![Casual Starting Stations](Visualizations/05_Top_10_Starting_Stations_Casual.png)
+
+### 6. Top 10 Starting Stations — Members
+
+![Member Starting Stations](Visualizations/06_Top_10_Starting_Stations_Members.png)
+
+### 7. Top 10 Ending Stations — Members
+
+![Member Ending Stations](Visualizations/07_Top_10_Ending_Stations_Members.png)
+
+### 8. Top 10 Ending Stations — Casual Riders
+
+![Casual Ending Stations](Visualizations/08_Top_10_Ending_Stations_Casual.png)
+
+### 9. Trip Distance
+
+![Trip Distance](Visualizations/09_Trip_Distance.png)
+
 ## Deliverables
 
 - **Final report:** [View Report](Report/)
@@ -48,8 +86,6 @@ The analysis examines ride distribution, seasonal usage, ride duration, weekday-
 - **SQL scripts:** [Explore SQL Scripts](SQL/)
 
 ## Project Folder Structure
-
-The repository is organized into the following folders:
 
 - **Report/** — Final analytical report.
 - **SQL/** — Data preparation, validation, and analysis scripts.
